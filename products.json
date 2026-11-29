@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-29T14:50:37.305210+00:00",
-  "total": 31,
+  "actualizado": "2026-11-29T23:34:43.477907+00:00",
+  "total": 30,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -50,9 +50,9 @@
       "talles": {
         "35/36": 7,
         "37/38": 17,
-        "39/40": 9
+        "39/40": 8
       },
-      "unidades": 33,
+      "unidades": 32,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -242,10 +242,10 @@
       "talles": {
         "39/40": 3,
         "41/42": 5,
-        "43/44": 2,
+        "43/44": 1,
         "45/46": 2
       },
-      "unidades": 12,
+      "unidades": 11,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -284,22 +284,6 @@
       "precio": 10924
     },
     {
-      "codigo": "IP0010-1342",
-      "nombre": "Ipanema LEME SLIDE FEM",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-1599073905-ojotas-mujer-chinelas-ipanema-leme-slide-fem-_JM",
-      "imagen": "https://http2.mlstatic.com/D_834407-MLA99895191766_122025-O.jpg",
-      "color": "IP0010-1342",
-      "modelo": "Ipanema LEME SLIDE FEM",
-      "genero": "",
-      "marca": "Ipanema",
-      "talles": {
-        "40.5": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
-      "precio": 12649
-    },
-    {
       "codigo": "IP0036-1442",
       "nombre": "Ipanema Glow Trendy Slide AD",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2747742682-ojotas-ipanema-glow-trendy-slide-ad-_JM",
@@ -313,9 +297,9 @@
         "37": 4,
         "38": 9,
         "39": 11,
-        "40.5": 4
+        "40.5": 3
       },
-      "unidades": 31,
+      "unidades": 30,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -372,10 +356,10 @@
         "36": 1,
         "37": 1,
         "38": 4,
-        "39": 7,
+        "39": 6,
         "40.5": 2
       },
-      "unidades": 15,
+      "unidades": 14,
       "cantidad_talles": 5,
       "precio": 16307
     },
@@ -406,9 +390,9 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "39": 3
+        "39": 2
       },
-      "unidades": 3,
+      "unidades": 2,
       "cantidad_talles": 1,
       "precio": 16307
     },
