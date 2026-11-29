@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T04:54:04.910627+00:00",
+  "actualizado": "2026-11-29T14:50:37.305210+00:00",
   "total": 31,
   "productos": [
     {
@@ -332,10 +332,10 @@
         "36": 3,
         "37": 5,
         "38": 8,
-        "39": 9,
+        "39": 8,
         "40.5": 3
       },
-      "unidades": 28,
+      "unidades": 27,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -523,11 +523,10 @@
       "genero": "",
       "marca": "Rider",
       "talles": {
-        "41": 1,
-        "42": 1
+        "41": 1
       },
-      "unidades": 2,
-      "cantidad_talles": 2,
+      "unidades": 1,
+      "cantidad_talles": 1,
       "precio": 16784
     },
     {
