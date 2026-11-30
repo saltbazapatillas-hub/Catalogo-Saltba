@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T05:30:50.959213+00:00",
-  "total": 30,
+  "actualizado": "2026-11-30T17:57:22.269914+00:00",
+  "total": 27,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -159,22 +159,6 @@
       "precio": 43999
     },
     {
-      "codigo": "HA0178-90",
-      "nombre": "Havaianas Slide Zero",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4188624664-havaianas-ojotas-chancletas-slide-zero-originales-unisex-negro-4546-_JM",
-      "imagen": "https://http2.mlstatic.com/D_799696-MLA119580339142_112026-O.webp",
-      "color": "HA0178-90",
-      "modelo": "Havaianas Slide Zero",
-      "genero": "",
-      "marca": "Havaianas",
-      "talles": {
-        "45/46": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
-      "precio": 30263
-    },
-    {
       "codigo": "HA0178-3180",
       "nombre": "Havaianas Slide Zero",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2281898547-havaianas-ojotas-chancletas-slide-zero-originales-unisex-rojo-3738-_JM",
@@ -222,11 +206,10 @@
       "marca": "Havaianas",
       "talles": {
         "41/42": 2,
-        "43/44": 4,
-        "45/46": 1
+        "43/44": 4
       },
-      "unidades": 7,
-      "cantidad_talles": 3,
+      "unidades": 6,
+      "cantidad_talles": 2,
       "precio": 40526
     },
     {
@@ -252,7 +235,7 @@
       "codigo": "IP0002-232",
       "nombre": "Ipanema ANAT CLASSIC SLIDE KIDS",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2611398768-chancla-slide-ninos-ipanema-anat-classic-slide-kids-_JM",
-      "imagen": "https://http2.mlstatic.com/D_808781-MLA99340620798_112025-O.jpg",
+      "imagen": "https://http2.mlstatic.com/D_695591-MLA100383306359_122025-O.jpg",
       "color": "IP0002-232",
       "modelo": "Ipanema ANAT CLASSIC SLIDE KIDS",
       "genero": "",
@@ -264,22 +247,6 @@
       },
       "unidades": 7,
       "cantidad_talles": 3,
-      "precio": 10924
-    },
-    {
-      "codigo": "IP0002-1331",
-      "nombre": "Ipanema ANAT CLASSIC SLIDE KIDS",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2611398768-chancla-slide-ninos-ipanema-anat-classic-slide-kids-_JM",
-      "imagen": "https://http2.mlstatic.com/D_695591-MLA100383306359_122025-O.jpg",
-      "color": "IP0002-1331",
-      "modelo": "Ipanema ANAT CLASSIC SLIDE KIDS",
-      "genero": "",
-      "marca": "Ipanema",
-      "talles": {
-        "27.5": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
       "precio": 10924
     },
     {
@@ -295,10 +262,10 @@
         "36": 3,
         "37": 3,
         "38": 9,
-        "39": 11,
+        "39": 10,
         "40.5": 3
       },
-      "unidades": 29,
+      "unidades": 28,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -313,12 +280,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 3,
-        "37": 5,
+        "37": 4,
         "38": 8,
         "39": 8,
         "40.5": 3
       },
-      "unidades": 27,
+      "unidades": 26,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -335,10 +302,10 @@
         "36": 4,
         "37": 7,
         "38": 11,
-        "39": 16,
+        "39": 15,
         "40.5": 7
       },
-      "unidades": 45,
+      "unidades": 44,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -353,45 +320,27 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "37": 1,
         "38": 4,
-        "39": 6,
+        "39": 5,
         "40.5": 2
       },
-      "unidades": 14,
-      "cantidad_talles": 5,
+      "unidades": 12,
+      "cantidad_talles": 4,
       "precio": 16307
     },
     {
       "codigo": "IP0052-669",
       "nombre": "Ipanema Shine Slide",
       "link": "https://articulo.mercadolibre.com.ar/MLA-4080105800-sandalias-ipanema-shine-slide-ojotas-mujer-marron-38-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_664497-MLA118844234017_102026-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_977710-MLA117255625538_102026-O.webp",
       "color": "IP0052-669",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "38": 1,
-        "39": 2
+        "38": 1
       },
-      "unidades": 3,
-      "cantidad_talles": 2,
-      "precio": 16307
-    },
-    {
-      "codigo": "IP0052-1636",
-      "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2157304791-sandalias-ipanema-shine-slide-ojotas-mujer-verde-39-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_977710-MLA117255625538_102026-O.webp",
-      "color": "IP0052-1636",
-      "modelo": "Ipanema Shine Slide",
-      "genero": "",
-      "marca": "Ipanema",
-      "talles": {
-        "39": 2
-      },
-      "unidades": 2,
+      "unidades": 1,
       "cantidad_talles": 1,
       "precio": 16307
     },
