@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T08:20:25.506720+00:00",
+  "actualizado": "2026-12-02T09:53:31.073134+00:00",
   "total": 26,
   "productos": [
     {
@@ -32,9 +32,9 @@
       "talles": {
         "35/36": 10,
         "37/38": 18,
-        "39/40": 7
+        "39/40": 6
       },
-      "unidades": 35,
+      "unidades": 34,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -49,10 +49,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 7,
-        "37/38": 17,
+        "37/38": 16,
         "39/40": 8
       },
-      "unidades": 32,
+      "unidades": 31,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -66,9 +66,9 @@
       "genero": "",
       "marca": "Crocs",
       "talles": {
-        "M13": 3
+        "M13": 4
       },
-      "unidades": 3,
+      "unidades": 4,
       "cantidad_talles": 1,
       "precio": 36790
     },
@@ -186,11 +186,11 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 4,
-        "37/38": 9,
+        "37/38": 8,
         "39/40": 8,
         "41/42": 2
       },
-      "unidades": 23,
+      "unidades": 22,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -222,11 +222,11 @@
       "marca": "Havaianas",
       "talles": {
         "39/40": 3,
-        "41/42": 5,
+        "41/42": 4,
         "43/44": 1,
         "45/46": 2
       },
-      "unidades": 11,
+      "unidades": 10,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -260,11 +260,11 @@
       "talles": {
         "36": 3,
         "37": 3,
-        "38": 9,
+        "38": 8,
         "39": 9,
-        "40.5": 3
+        "40.5": 2
       },
-      "unidades": 27,
+      "unidades": 25,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -281,10 +281,10 @@
         "36": 3,
         "37": 3,
         "38": 8,
-        "39": 8,
+        "39": 7,
         "40.5": 2
       },
-      "unidades": 24,
+      "unidades": 23,
       "cantidad_talles": 5,
       "precio": 18722
     },
