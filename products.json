@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T09:53:31.073134+00:00",
+  "actualizado": "2026-12-03T14:16:22.408276+00:00",
   "total": 26,
   "productos": [
     {
@@ -14,9 +14,9 @@
       "talles": {
         "35/36": 8,
         "37/38": 19,
-        "39/40": 13
+        "39/40": 12
       },
-      "unidades": 40,
+      "unidades": 39,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -49,10 +49,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 7,
-        "37/38": 16,
+        "37/38": 15,
         "39/40": 8
       },
-      "unidades": 31,
+      "unidades": 30,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -205,9 +205,9 @@
       "marca": "Havaianas",
       "talles": {
         "41/42": 2,
-        "43/44": 4
+        "43/44": 3
       },
-      "unidades": 6,
+      "unidades": 5,
       "cantidad_talles": 2,
       "precio": 40526
     },
@@ -222,11 +222,11 @@
       "marca": "Havaianas",
       "talles": {
         "39/40": 3,
-        "41/42": 4,
+        "41/42": 3,
         "43/44": 1,
         "45/46": 2
       },
-      "unidades": 10,
+      "unidades": 9,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -249,6 +249,26 @@
       "precio": 10924
     },
     {
+      "codigo": "IP0036-1718",
+      "nombre": "Ipanema Glow Trendy Slide AD",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2747742682-ojotas-ipanema-glow-trendy-slide-ad-_JM",
+      "imagen": "https://http2.mlstatic.com/D_714803-MLA103237837146_012026-O.webp",
+      "color": "IP0036-1718",
+      "modelo": "Ipanema Glow Trendy Slide AD",
+      "genero": "",
+      "marca": "Ipanema",
+      "talles": {
+        "36": 2,
+        "37": 4,
+        "38": 6,
+        "39": 8,
+        "40.5": 4
+      },
+      "unidades": 24,
+      "cantidad_talles": 5,
+      "precio": 11499
+    },
+    {
       "codigo": "IP0036-1442",
       "nombre": "Ipanema Glow Trendy Slide AD",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2747742682-ojotas-ipanema-glow-trendy-slide-ad-_JM",
@@ -259,12 +279,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 3,
-        "37": 3,
+        "37": 2,
         "38": 8,
         "39": 9,
-        "40.5": 2
+        "40.5": 1
       },
-      "unidades": 25,
+      "unidades": 23,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -279,12 +299,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 3,
-        "37": 3,
-        "38": 8,
-        "39": 7,
+        "37": 2,
+        "38": 7,
+        "39": 8,
         "40.5": 2
       },
-      "unidades": 23,
+      "unidades": 22,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -292,7 +312,7 @@
       "codigo": "IP0047-141",
       "nombre": "Ipanema Shine Slide Trendy",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2155144899-ojotas-mujer-ipanema-shine-slide-trendy-negrobeige-36-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_651163-MLA117253792404_102026-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_649367-MLA117253557428_102026-O.webp",
       "color": "IP0047-141",
       "modelo": "Ipanema Shine Slide Trendy",
       "genero": "",
@@ -312,7 +332,7 @@
       "codigo": "IP0052-1634",
       "nombre": "Ipanema Shine Slide",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2157304957-sandalias-ipanema-shine-slide-ojotas-mujer-hueso-y-beige-hueso-beige-36-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_977710-MLA117255625538_102026-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_905866-MLA117255536472_102026-O.jpg",
       "color": "IP0052-1634",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
@@ -427,22 +447,6 @@
       "unidades": 2,
       "cantidad_talles": 2,
       "precio": 25190
-    },
-    {
-      "codigo": "RD0002-26",
-      "nombre": "Rider Feel Slide AD",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2185898325-ojotas-hombre-rider-feel-slide-ad-chancletas-negro-41-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_932364-MLA117733719818_102026-O.webp",
-      "color": "RD0002-26",
-      "modelo": "Rider Feel Slide AD",
-      "genero": "",
-      "marca": "Rider",
-      "talles": {
-        "41": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
-      "precio": 16784
     },
     {
       "codigo": "RD0003-1638",
