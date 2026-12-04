@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T09:26:07.617920+00:00",
-  "total": 29,
+  "actualizado": "2026-12-04T20:10:03.163108+00:00",
+  "total": 31,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -156,6 +156,40 @@
       "unidades": 1,
       "cantidad_talles": 1,
       "precio": 43999
+    },
+    {
+      "codigo": "HA0178-555",
+      "nombre": "Havaianas Slide Zero",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2350829487-ojotas-havaianas-originales-slide-zero-unisex-azul-marino-3536-_JM",
+      "imagen": "https://http2.mlstatic.com/D_803768-MLA121303069935_112026-O.webp",
+      "color": "HA0178-555",
+      "modelo": "Havaianas Slide Zero",
+      "genero": "",
+      "marca": "Havaianas",
+      "talles": {
+        "35/36": 1,
+        "37/38": 1,
+        "39/40": 1
+      },
+      "unidades": 3,
+      "cantidad_talles": 3,
+      "precio": 30263
+    },
+    {
+      "codigo": "HA0178-90",
+      "nombre": "Havaianas Slide Zero",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4275608768-ojotas-havaianas-originales-slide-zero-unisex-negro-negro-4142-_JM",
+      "imagen": "https://http2.mlstatic.com/D_715262-MLA119580510442_112026-O.webp",
+      "color": "HA0178-90",
+      "modelo": "Havaianas Slide Zero",
+      "genero": "",
+      "marca": "Havaianas",
+      "talles": {
+        "41/42": 1
+      },
+      "unidades": 1,
+      "cantidad_talles": 1,
+      "precio": 30263
     },
     {
       "codigo": "HA0178-3180",
