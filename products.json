@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T20:10:03.163108+00:00",
+  "actualizado": "2026-12-05T05:30:09.386552+00:00",
   "total": 31,
   "productos": [
     {
@@ -168,10 +168,10 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 1,
-        "37/38": 1,
-        "39/40": 1
+        "37/38": 3,
+        "39/40": 4
       },
-      "unidades": 3,
+      "unidades": 8,
       "cantidad_talles": 3,
       "precio": 30263
     },
@@ -220,11 +220,11 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 4,
-        "37/38": 8,
+        "37/38": 7,
         "39/40": 8,
         "41/42": 2
       },
-      "unidades": 22,
+      "unidades": 21,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -315,10 +315,10 @@
         "36": 3,
         "37": 2,
         "38": 8,
-        "39": 9,
+        "39": 8,
         "40.5": 1
       },
-      "unidades": 23,
+      "unidades": 22,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -335,10 +335,10 @@
         "36": 3,
         "37": 2,
         "38": 7,
-        "39": 8,
+        "39": 7,
         "40.5": 2
       },
-      "unidades": 22,
+      "unidades": 21,
       "cantidad_talles": 5,
       "precio": 18722
     },
