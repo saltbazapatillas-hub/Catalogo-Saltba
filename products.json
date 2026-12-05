@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T05:30:09.386552+00:00",
+  "actualizado": "2026-12-05T14:58:52.130932+00:00",
   "total": 31,
   "productos": [
     {
@@ -315,10 +315,10 @@
         "36": 3,
         "37": 2,
         "38": 8,
-        "39": 8,
+        "39": 7,
         "40.5": 1
       },
-      "unidades": 22,
+      "unidades": 21,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -365,20 +365,19 @@
     {
       "codigo": "IP0052-1634",
       "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4272369816-sandalias-ojotas-mujer-ipanema-shine-slide-hueso-beige-36-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4272369822-sandalias-ojotas-mujer-ipanema-shine-slide-hueso-beige-38-ar-_JM",
       "imagen": "https://http2.mlstatic.com/D_908890-MLA119460363089_102026-O.jpg",
       "color": "IP0052-1634",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "36": 1,
         "38": 4,
         "39": 5,
         "40.5": 1
       },
-      "unidades": 11,
-      "cantidad_talles": 4,
+      "unidades": 10,
+      "cantidad_talles": 3,
       "precio": 16307
     },
     {
@@ -393,11 +392,11 @@
       "talles": {
         "36": 4,
         "37": 6,
-        "38": 6,
+        "38": 5,
         "39": 4,
         "40.5": 2
       },
-      "unidades": 22,
+      "unidades": 21,
       "cantidad_talles": 5,
       "precio": 16307
     },
@@ -433,11 +432,11 @@
       "talles": {
         "36": 1,
         "37": 2,
-        "38": 3,
+        "38": 2,
         "39": 4,
-        "40.5": 2
+        "40.5": 1
       },
-      "unidades": 12,
+      "unidades": 10,
       "cantidad_talles": 5,
       "precio": 16307
     },
