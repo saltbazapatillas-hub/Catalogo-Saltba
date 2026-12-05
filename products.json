@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T14:58:52.130932+00:00",
+  "actualizado": "2026-12-05T23:40:21.600478+00:00",
   "total": 31,
   "productos": [
     {
@@ -14,9 +14,9 @@
       "talles": {
         "35/36": 8,
         "37/38": 19,
-        "39/40": 12
+        "39/40": 11
       },
-      "unidades": 39,
+      "unidades": 38,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -30,11 +30,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 10,
-        "37/38": 17,
+        "35/36": 9,
+        "37/38": 16,
         "39/40": 6
       },
-      "unidades": 33,
+      "unidades": 31,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -219,12 +219,12 @@
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "35/36": 4,
+        "35/36": 3,
         "37/38": 7,
         "39/40": 8,
         "41/42": 2
       },
-      "unidades": 21,
+      "unidades": 20,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -239,9 +239,9 @@
       "marca": "Havaianas",
       "talles": {
         "41/42": 2,
-        "43/44": 3
+        "43/44": 2
       },
-      "unidades": 5,
+      "unidades": 4,
       "cantidad_talles": 2,
       "precio": 40526
     },
@@ -295,10 +295,10 @@
         "36": 2,
         "37": 4,
         "38": 6,
-        "39": 8,
+        "39": 7,
         "40.5": 4
       },
-      "unidades": 24,
+      "unidades": 23,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -313,12 +313,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 3,
-        "37": 2,
+        "37": 1,
         "38": 8,
         "39": 7,
         "40.5": 1
       },
-      "unidades": 21,
+      "unidades": 20,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -393,10 +393,10 @@
         "36": 4,
         "37": 6,
         "38": 5,
-        "39": 4,
+        "39": 3,
         "40.5": 2
       },
-      "unidades": 21,
+      "unidades": 20,
       "cantidad_talles": 5,
       "precio": 16307
     },
@@ -412,11 +412,11 @@
       "talles": {
         "36": 2,
         "37": 4,
-        "38": 6,
+        "38": 5,
         "39": 8,
         "40.5": 4
       },
-      "unidades": 24,
+      "unidades": 23,
       "cantidad_talles": 5,
       "precio": 16307
     },
@@ -433,10 +433,10 @@
         "36": 1,
         "37": 2,
         "38": 2,
-        "39": 4,
+        "39": 3,
         "40.5": 1
       },
-      "unidades": 10,
+      "unidades": 9,
       "cantidad_talles": 5,
       "precio": 16307
     },
