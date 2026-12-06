@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T14:58:09.282460+00:00",
+  "actualizado": "2026-12-06T23:47:24.882709+00:00",
   "total": 31,
   "productos": [
     {
@@ -48,11 +48,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 7,
+        "35/36": 6,
         "37/38": 13,
-        "39/40": 8
+        "39/40": 7
       },
-      "unidades": 28,
+      "unidades": 26,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -313,13 +313,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 3,
-        "37": 1,
         "38": 8,
         "39": 7,
         "40.5": 1
       },
-      "unidades": 20,
-      "cantidad_talles": 5,
+      "unidades": 19,
+      "cantidad_talles": 4,
       "precio": 11499
     },
     {
@@ -335,10 +334,10 @@
         "36": 3,
         "37": 2,
         "38": 6,
-        "39": 7,
+        "39": 6,
         "40.5": 2
       },
-      "unidades": 20,
+      "unidades": 19,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -365,19 +364,20 @@
     {
       "codigo": "IP0052-1634",
       "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4272369822-sandalias-ojotas-mujer-ipanema-shine-slide-hueso-beige-38-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4272369816-sandalias-ojotas-mujer-ipanema-shine-slide-hueso-beige-36-ar-_JM",
       "imagen": "https://http2.mlstatic.com/D_908890-MLA119460363089_102026-O.jpg",
       "color": "IP0052-1634",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
+        "36": 1,
         "38": 4,
-        "39": 5,
+        "39": 4,
         "40.5": 1
       },
       "unidades": 10,
-      "cantidad_talles": 3,
+      "cantidad_talles": 4,
       "precio": 16307
     },
     {
@@ -392,11 +392,11 @@
       "talles": {
         "36": 4,
         "37": 6,
-        "38": 5,
+        "38": 4,
         "39": 3,
         "40.5": 2
       },
-      "unidades": 20,
+      "unidades": 19,
       "cantidad_talles": 5,
       "precio": 16307
     },
@@ -411,12 +411,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 2,
-        "37": 4,
+        "37": 3,
         "38": 5,
         "39": 8,
         "40.5": 4
       },
-      "unidades": 23,
+      "unidades": 22,
       "cantidad_talles": 5,
       "precio": 16307
     },
