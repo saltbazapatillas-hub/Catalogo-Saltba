@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T23:47:24.882709+00:00",
+  "actualizado": "2026-12-07T05:33:43.557793+00:00",
   "total": 31,
   "productos": [
     {
@@ -12,11 +12,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 8,
+        "35/36": 7,
         "37/38": 19,
         "39/40": 11
       },
-      "unidades": 38,
+      "unidades": 37,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -331,13 +331,13 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "36": 3,
+        "36": 2,
         "37": 2,
         "38": 6,
         "39": 6,
         "40.5": 2
       },
-      "unidades": 19,
+      "unidades": 18,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -411,12 +411,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 2,
-        "37": 3,
+        "37": 2,
         "38": 5,
         "39": 8,
         "40.5": 4
       },
-      "unidades": 22,
+      "unidades": 21,
       "cantidad_talles": 5,
       "precio": 16307
     },
@@ -431,12 +431,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "37": 2,
+        "37": 1,
         "38": 2,
         "39": 3,
         "40.5": 1
       },
-      "unidades": 9,
+      "unidades": 8,
       "cantidad_talles": 5,
       "precio": 16307
     },
