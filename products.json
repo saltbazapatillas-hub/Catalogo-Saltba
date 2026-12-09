@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T22:53:25.284073+00:00",
+  "actualizado": "2026-12-09T08:53:16.763311+00:00",
   "total": 31,
   "productos": [
     {
@@ -256,10 +256,10 @@
       "marca": "Havaianas",
       "talles": {
         "39/40": 3,
-        "41/42": 3,
+        "41/42": 2,
         "45/46": 1
       },
-      "unidades": 7,
+      "unidades": 6,
       "cantidad_talles": 3,
       "precio": 40526
     },
@@ -294,10 +294,10 @@
         "36": 1,
         "37": 2,
         "38": 6,
-        "39": 7,
+        "39": 6,
         "40.5": 4
       },
-      "unidades": 20,
+      "unidades": 19,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -313,10 +313,10 @@
       "talles": {
         "37": 1,
         "38": 3,
-        "39": 6,
+        "39": 4,
         "40.5": 1
       },
-      "unidades": 11,
+      "unidades": 9,
       "cantidad_talles": 4,
       "precio": 11499
     },
@@ -389,31 +389,29 @@
       "talles": {
         "36": 3,
         "37": 6,
-        "38": 3,
+        "38": 2,
         "39": 1,
         "40.5": 2
       },
-      "unidades": 15,
+      "unidades": 14,
       "cantidad_talles": 5,
       "precio": 16307
     },
     {
       "codigo": "IP0052-141",
       "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4272369748-sandalias-ojotas-mujer-ipanema-shine-slide-negrobeige-36-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4272357476-sandalias-ojotas-mujer-ipanema-shine-slide-negrobeige-38-ar-_JM",
       "imagen": "https://http2.mlstatic.com/D_699003-MLA117254213354_102026-O.jpg",
       "color": "IP0052-141",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "36": 2,
         "38": 4,
-        "39": 8,
-        "40.5": 1
+        "39": 7
       },
-      "unidades": 15,
-      "cantidad_talles": 4,
+      "unidades": 11,
+      "cantidad_talles": 2,
       "precio": 16307
     },
     {
