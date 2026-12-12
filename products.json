@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T13:02:12.844261+00:00",
+  "actualizado": "2026-12-12T09:00:32.861049+00:00",
   "total": 31,
   "productos": [
     {
@@ -13,10 +13,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 6,
-        "37/38": 18,
-        "39/40": 11
+        "37/38": 17,
+        "39/40": 10
       },
-      "unidades": 35,
+      "unidades": 33,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -31,10 +31,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 7,
-        "37/38": 15,
+        "37/38": 14,
         "39/40": 5
       },
-      "unidades": 27,
+      "unidades": 26,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -49,10 +49,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 2,
-        "37/38": 11,
+        "37/38": 8,
         "39/40": 5
       },
-      "unidades": 18,
+      "unidades": 15,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -168,10 +168,10 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 1,
-        "37/38": 3,
+        "37/38": 2,
         "39/40": 4
       },
-      "unidades": 8,
+      "unidades": 7,
       "cantidad_talles": 3,
       "precio": 30263
     },
@@ -254,11 +254,10 @@
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "39/40": 3,
-        "41/42": 1
+        "39/40": 3
       },
-      "unidades": 4,
-      "cantidad_talles": 2,
+      "unidades": 3,
+      "cantidad_talles": 1,
       "precio": 40526
     },
     {
@@ -290,12 +289,12 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "37": 2,
+        "37": 1,
         "38": 6,
         "39": 6,
         "40.5": 4
       },
-      "unidades": 19,
+      "unidades": 18,
       "cantidad_talles": 5,
       "precio": 11499
     },
@@ -309,13 +308,12 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "37": 1,
         "38": 1,
         "39": 2,
         "40.5": 1
       },
-      "unidades": 5,
-      "cantidad_talles": 4,
+      "unidades": 4,
+      "cantidad_talles": 3,
       "precio": 11499
     },
     {
@@ -330,9 +328,9 @@
       "talles": {
         "36": 1,
         "38": 6,
-        "39": 5
+        "39": 4
       },
-      "unidades": 12,
+      "unidades": 11,
       "cantidad_talles": 3,
       "precio": 18722
     },
@@ -360,7 +358,7 @@
       "codigo": "IP0052-1634",
       "nombre": "Ipanema Shine Slide",
       "link": "https://articulo.mercadolibre.com.ar/MLA-4272307288-sandalias-ojotas-mujer-ipanema-shine-slide-hueso-beige-39-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_908890-MLA119460363089_102026-O.jpg",
+      "imagen": "https://http2.mlstatic.com/D_719382-MLA119460680115_102026-O.webp",
       "color": "IP0052-1634",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
@@ -376,19 +374,20 @@
     {
       "codigo": "IP0052-669",
       "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4272369790-sandalias-ojotas-mujer-ipanema-shine-slide-marron-37-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4306696064-sandalias-ipanema-shine-slide-ojotas-mujer-marron-marron-345-ar-con-embalaje-adicional-_JM",
       "imagen": "https://http2.mlstatic.com/D_657090-MLA117254063086_102026-O.jpg",
       "color": "IP0052-669",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "37": 6,
+        "34.5": 2,
+        "37": 5,
         "38": 2,
-        "40.5": 2
+        "40.5": 1
       },
       "unidades": 10,
-      "cantidad_talles": 3,
+      "cantidad_talles": 4,
       "precio": 16307
     },
     {
@@ -402,9 +401,9 @@
       "marca": "Ipanema",
       "talles": {
         "38": 3,
-        "39": 4
+        "39": 2
       },
-      "unidades": 7,
+      "unidades": 5,
       "cantidad_talles": 2,
       "precio": 16307
     },
@@ -418,10 +417,10 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "38": 2,
+        "38": 1,
         "39": 3
       },
-      "unidades": 5,
+      "unidades": 4,
       "cantidad_talles": 2,
       "precio": 16307
     },
