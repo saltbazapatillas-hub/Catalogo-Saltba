@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T09:00:32.861049+00:00",
-  "total": 31,
+  "actualizado": "2026-12-13T03:39:21.281982+00:00",
+  "total": 30,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -32,9 +32,9 @@
       "talles": {
         "35/36": 7,
         "37/38": 14,
-        "39/40": 5
+        "39/40": 3
       },
-      "unidades": 26,
+      "unidades": 24,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -48,11 +48,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 2,
-        "37/38": 8,
+        "35/36": 1,
+        "37/38": 6,
         "39/40": 5
       },
-      "unidades": 15,
+      "unidades": 12,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -126,7 +126,7 @@
       "codigo": "HA0133-8910",
       "nombre": "Havaianas Slide Classic",
       "link": "https://articulo.mercadolibre.com.ar/MLA-1457722079-ojotas-havaianas-mujer-chilenas-sandalias-slide-classic-_JM",
-      "imagen": "https://http2.mlstatic.com/D_676469-MLA80076265894_102024-O.jpg",
+      "imagen": "https://http2.mlstatic.com/D_616324-MLA119186331852_112026-O.jpg",
       "color": "HA0133-8910",
       "modelo": "Havaianas Slide Classic",
       "genero": "",
@@ -142,22 +142,6 @@
       "precio": 42842
     },
     {
-      "codigo": "HA0134-3544",
-      "nombre": "Havaianas Slide Classic Brasil",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-1947321388-ojotas-havaianas-mujer-chilenas-slide-classic-brasil-_JM",
-      "imagen": "https://http2.mlstatic.com/D_616324-MLA119186331852_112026-O.jpg",
-      "color": "HA0134-3544",
-      "modelo": "Havaianas Slide Classic Brasil",
-      "genero": "",
-      "marca": "Havaianas",
-      "talles": {
-        "41/42": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
-      "precio": 43999
-    },
-    {
       "codigo": "HA0178-555",
       "nombre": "Havaianas Slide Zero",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2350829487-ojotas-havaianas-originales-slide-zero-unisex-azul-marino-3536-_JM",
@@ -168,10 +152,10 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 1,
-        "37/38": 2,
+        "37/38": 1,
         "39/40": 4
       },
-      "unidades": 7,
+      "unidades": 6,
       "cantidad_talles": 3,
       "precio": 30263
     },
@@ -201,11 +185,11 @@
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "37/38": 3,
+        "37/38": 2,
         "39/40": 3,
         "41/42": 1
       },
-      "unidades": 7,
+      "unidades": 6,
       "cantidad_talles": 3,
       "precio": 30263
     },
@@ -288,14 +272,13 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "36": 1,
         "37": 1,
-        "38": 6,
+        "38": 5,
         "39": 6,
-        "40.5": 4
+        "40.5": 3
       },
-      "unidades": 18,
-      "cantidad_talles": 5,
+      "unidades": 15,
+      "cantidad_talles": 4,
       "precio": 11499
     },
     {
@@ -308,12 +291,10 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "38": 1,
-        "39": 2,
-        "40.5": 1
+        "39": 2
       },
-      "unidades": 4,
-      "cantidad_talles": 3,
+      "unidades": 2,
+      "cantidad_talles": 1,
       "precio": 11499
     },
     {
@@ -328,9 +309,9 @@
       "talles": {
         "36": 1,
         "38": 6,
-        "39": 4
+        "39": 3
       },
-      "unidades": 11,
+      "unidades": 10,
       "cantidad_talles": 3,
       "precio": 18722
     },
@@ -346,11 +327,11 @@
       "talles": {
         "36": 2,
         "37": 6,
-        "38": 10,
+        "38": 9,
         "39": 15,
         "40.5": 6
       },
-      "unidades": 39,
+      "unidades": 38,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -383,11 +364,10 @@
       "talles": {
         "34.5": 2,
         "37": 5,
-        "38": 2,
-        "40.5": 1
+        "38": 2
       },
-      "unidades": 10,
-      "cantidad_talles": 4,
+      "unidades": 9,
+      "cantidad_talles": 3,
       "precio": 16307
     },
     {
@@ -401,27 +381,26 @@
       "marca": "Ipanema",
       "talles": {
         "38": 3,
-        "39": 2
+        "39": 1
       },
-      "unidades": 5,
+      "unidades": 4,
       "cantidad_talles": 2,
       "precio": 16307
     },
     {
       "codigo": "IP0052-1636",
       "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4272307310-sandalias-ojotas-mujer-ipanema-shine-slide-verde-38-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4272357544-sandalias-ojotas-mujer-ipanema-shine-slide-verde-39-ar-_JM",
       "imagen": "https://http2.mlstatic.com/D_667481-MLA118845597451_102026-O.jpg",
       "color": "IP0052-1636",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "38": 1,
         "39": 3
       },
-      "unidades": 4,
-      "cantidad_talles": 2,
+      "unidades": 3,
+      "cantidad_talles": 1,
       "precio": 16307
     },
     {
