@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T11:50:36.923800+00:00",
-  "total": 30,
+  "actualizado": "2026-12-15T09:15:33.133432+00:00",
+  "total": 28,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -12,11 +12,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 6,
+        "35/36": 5,
         "37/38": 17,
         "39/40": 10
       },
-      "unidades": 33,
+      "unidades": 32,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -30,29 +30,30 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 7,
+        "35/36": 6,
         "37/38": 14,
         "39/40": 2
       },
-      "unidades": 23,
+      "unidades": 22,
       "cantidad_talles": 3,
       "precio": 20000
     },
     {
       "codigo": "YC0143-1724",
       "nombre": "Chimmy Churry SANDALIA MAR",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2320956041-sandalias-mujer-chimmy-churry-mar-verde-militar-37-38-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2320968203-sandalias-mujer-chimmy-churry-mar-verde-militar-35-36-_JM",
       "imagen": "https://http2.mlstatic.com/D_765062-MLA82921751923_032025-O.webp",
       "color": "YC0143-1724",
       "modelo": "Chimmy Churry SANDALIA MAR",
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "37/38": 5,
+        "35/36": 1,
+        "37/38": 2,
         "39/40": 5
       },
-      "unidades": 10,
-      "cantidad_talles": 2,
+      "unidades": 8,
+      "cantidad_talles": 3,
       "precio": 20000
     },
     {
@@ -65,9 +66,9 @@
       "genero": "",
       "marca": "Crocs",
       "talles": {
-        "M13": 4
+        "M13": 3
       },
-      "unidades": 4,
+      "unidades": 3,
       "cantidad_talles": 1,
       "precio": 36790
     },
@@ -132,30 +133,29 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 2,
-        "37/38": 6,
-        "39/40": 4,
+        "37/38": 5,
+        "39/40": 3,
         "41/42": 2
       },
-      "unidades": 14,
+      "unidades": 12,
       "cantidad_talles": 4,
       "precio": 42842
     },
     {
       "codigo": "HA0178-555",
       "nombre": "Havaianas Slide Zero",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2350829487-ojotas-havaianas-originales-slide-zero-unisex-azul-marino-3536-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2350889683-ojotas-havaianas-originales-slide-zero-unisex-azul-marino-3738-_JM",
       "imagen": "https://http2.mlstatic.com/D_803768-MLA121303069935_112026-O.webp",
       "color": "HA0178-555",
       "modelo": "Havaianas Slide Zero",
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "35/36": 1,
         "37/38": 1,
         "39/40": 4
       },
-      "unidades": 6,
-      "cantidad_talles": 3,
+      "unidades": 5,
+      "cantidad_talles": 2,
       "precio": 30263
     },
     {
@@ -265,34 +265,18 @@
       "codigo": "IP0036-1718",
       "nombre": "Ipanema Glow Trendy Slide AD",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2747742682-ojotas-ipanema-glow-trendy-slide-ad-_JM",
-      "imagen": "https://http2.mlstatic.com/D_714803-MLA103237837146_012026-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_843681-MLA103847478465_012026-O.jpg",
       "color": "IP0036-1718",
       "modelo": "Ipanema Glow Trendy Slide AD",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "38": 3,
-        "39": 3,
-        "40.5": 3
+        "38": 2,
+        "39": 2,
+        "40.5": 2
       },
-      "unidades": 9,
+      "unidades": 6,
       "cantidad_talles": 3,
-      "precio": 11499
-    },
-    {
-      "codigo": "IP0036-1442",
-      "nombre": "Ipanema Glow Trendy Slide AD",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2747742682-ojotas-ipanema-glow-trendy-slide-ad-_JM",
-      "imagen": "https://http2.mlstatic.com/D_843681-MLA103847478465_012026-O.jpg",
-      "color": "IP0036-1442",
-      "modelo": "Ipanema Glow Trendy Slide AD",
-      "genero": "",
-      "marca": "Ipanema",
-      "talles": {
-        "39": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
       "precio": 11499
     },
     {
@@ -306,10 +290,10 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "38": 5,
-        "39": 3
+        "38": 4,
+        "39": 1
       },
-      "unidades": 9,
+      "unidades": 6,
       "cantidad_talles": 3,
       "precio": 18722
     },
@@ -343,18 +327,17 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "39": 4,
-        "40.5": 1
+        "39": 3
       },
-      "unidades": 5,
-      "cantidad_talles": 2,
+      "unidades": 3,
+      "cantidad_talles": 1,
       "precio": 16307
     },
     {
       "codigo": "IP0052-669",
       "nombre": "Ipanema Shine Slide",
       "link": "https://articulo.mercadolibre.com.ar/MLA-4306696064-sandalias-ipanema-shine-slide-ojotas-mujer-marron-marron-345-ar-con-embalaje-adicional-_JM",
-      "imagen": "https://http2.mlstatic.com/D_657090-MLA117254063086_102026-O.jpg",
+      "imagen": "https://http2.mlstatic.com/D_699003-MLA117254213354_102026-O.jpg",
       "color": "IP0052-669",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
@@ -365,22 +348,6 @@
       },
       "unidades": 7,
       "cantidad_talles": 2,
-      "precio": 16307
-    },
-    {
-      "codigo": "IP0052-141",
-      "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4272357476-sandalias-ojotas-mujer-ipanema-shine-slide-negrobeige-38-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_699003-MLA117254213354_102026-O.jpg",
-      "color": "IP0052-141",
-      "modelo": "Ipanema Shine Slide",
-      "genero": "",
-      "marca": "Ipanema",
-      "talles": {
-        "38": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
       "precio": 16307
     },
     {
