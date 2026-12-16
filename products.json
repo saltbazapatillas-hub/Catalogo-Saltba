@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T09:15:33.133432+00:00",
-  "total": 28,
+  "actualizado": "2026-12-16T05:27:24.761113+00:00",
+  "total": 31,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -14,9 +14,9 @@
       "talles": {
         "35/36": 5,
         "37/38": 17,
-        "39/40": 10
+        "39/40": 9
       },
-      "unidades": 32,
+      "unidades": 31,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -42,19 +42,80 @@
       "codigo": "YC0143-1724",
       "nombre": "Chimmy Churry SANDALIA MAR",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2320968203-sandalias-mujer-chimmy-churry-mar-verde-militar-35-36-_JM",
-      "imagen": "https://http2.mlstatic.com/D_765062-MLA82921751923_032025-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_805401-MLA122051303610_122026-O.webp",
       "color": "YC0143-1724",
       "modelo": "Chimmy Churry SANDALIA MAR",
       "genero": "",
       "marca": "Chimmy",
       "talles": {
         "35/36": 1,
-        "37/38": 2,
-        "39/40": 5
+        "39/40": 4
       },
-      "unidades": 8,
-      "cantidad_talles": 3,
+      "unidades": 5,
+      "cantidad_talles": 2,
       "precio": 20000
+    },
+    {
+      "codigo": "YC0146-991",
+      "nombre": "Chimmy Churry SANDALIA URBAN",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2391881197-sandalias-mujer-chimmy-churry-urban-cuero-chocolate-chocolate-36-ar-_JM",
+      "imagen": "https://http2.mlstatic.com/D_674779-MLA123894703275_122026-O.jpg",
+      "color": "YC0146-991",
+      "modelo": "Chimmy Churry SANDALIA URBAN",
+      "genero": "",
+      "marca": "Chimmy",
+      "talles": {
+        "36": 10,
+        "37": 20,
+        "38": 30,
+        "39": 30,
+        "40": 20,
+        "41": 10
+      },
+      "unidades": 120,
+      "cantidad_talles": 6,
+      "precio": 60000
+    },
+    {
+      "codigo": "YC0146-26",
+      "nombre": "Chimmy Churry SANDALIA URBAN",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2391247355-sandalias-mujer-chimmy-churry-urban-negro-36-ar-_JM",
+      "imagen": "https://http2.mlstatic.com/D_807891-MLA123895147163_122026-O.jpg",
+      "color": "YC0146-26",
+      "modelo": "Chimmy Churry SANDALIA URBAN",
+      "genero": "",
+      "marca": "Chimmy",
+      "talles": {
+        "36": 8,
+        "38": 24,
+        "39": 24,
+        "40": 16,
+        "41": 8
+      },
+      "unidades": 80,
+      "cantidad_talles": 5,
+      "precio": 60000
+    },
+    {
+      "codigo": "YC0146-1685",
+      "nombre": "Chimmy Churry SANDALIA URBAN",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2391271139-sandalias-mujer-chimmy-churry-urban-suela-36-ar-_JM",
+      "imagen": "https://http2.mlstatic.com/D_765062-MLA82921751923_032025-O.webp",
+      "color": "YC0146-1685",
+      "modelo": "Chimmy Churry SANDALIA URBAN",
+      "genero": "",
+      "marca": "Chimmy",
+      "talles": {
+        "36": 10,
+        "37": 20,
+        "38": 30,
+        "39": 30,
+        "40": 20,
+        "41": 10
+      },
+      "unidades": 120,
+      "cantidad_talles": 6,
+      "precio": 60000
     },
     {
       "codigo": "CC0020-2",
@@ -98,12 +159,13 @@
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "35/36": 10,
-        "37/38": 19,
-        "39/40": 17
+        "35/36": 2,
+        "37/38": 5,
+        "39/40": 4,
+        "41/42": 1
       },
-      "unidades": 46,
-      "cantidad_talles": 3,
+      "unidades": 12,
+      "cantidad_talles": 4,
       "precio": 42842
     },
     {
@@ -144,18 +206,19 @@
     {
       "codigo": "HA0178-555",
       "nombre": "Havaianas Slide Zero",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2350889683-ojotas-havaianas-originales-slide-zero-unisex-azul-marino-3738-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2350829487-ojotas-havaianas-originales-slide-zero-unisex-azul-marino-3536-_JM",
       "imagen": "https://http2.mlstatic.com/D_803768-MLA121303069935_112026-O.webp",
       "color": "HA0178-555",
       "modelo": "Havaianas Slide Zero",
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "37/38": 1,
-        "39/40": 4
+        "35/36": 2,
+        "37/38": 6,
+        "39/40": 8
       },
-      "unidades": 5,
-      "cantidad_talles": 2,
+      "unidades": 16,
+      "cantidad_talles": 3,
       "precio": 30263
     },
     {
@@ -184,11 +247,11 @@
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "37/38": 2,
+        "37/38": 1,
         "39/40": 3,
         "41/42": 1
       },
-      "unidades": 6,
+      "unidades": 5,
       "cantidad_talles": 3,
       "precio": 30263
     },
@@ -221,9 +284,9 @@
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "41/42": 2
+        "41/42": 1
       },
-      "unidades": 2,
+      "unidades": 1,
       "cantidad_talles": 1,
       "precio": 40526
     },
@@ -272,10 +335,10 @@
       "marca": "Ipanema",
       "talles": {
         "38": 2,
-        "39": 2,
-        "40.5": 2
+        "39": 1,
+        "40.5": 1
       },
-      "unidades": 6,
+      "unidades": 4,
       "cantidad_talles": 3,
       "precio": 11499
     },
@@ -290,10 +353,10 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "38": 4,
+        "38": 3,
         "39": 1
       },
-      "unidades": 6,
+      "unidades": 5,
       "cantidad_talles": 3,
       "precio": 18722
     },
