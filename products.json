@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T05:27:24.761113+00:00",
+  "actualizado": "2026-12-16T16:32:56.429263+00:00",
   "total": 31,
   "productos": [
     {
@@ -13,10 +13,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 5,
-        "37/38": 17,
-        "39/40": 9
+        "37/38": 16,
+        "39/40": 8
       },
-      "unidades": 31,
+      "unidades": 29,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -65,14 +65,14 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "36": 10,
-        "37": 20,
-        "38": 30,
-        "39": 30,
-        "40": 20,
-        "41": 10
+        "36": 1,
+        "37": 2,
+        "38": 3,
+        "39": 3,
+        "40": 2,
+        "41": 1
       },
-      "unidades": 120,
+      "unidades": 12,
       "cantidad_talles": 6,
       "precio": 60000
     },
@@ -86,13 +86,13 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "36": 8,
-        "38": 24,
-        "39": 24,
-        "40": 16,
-        "41": 8
+        "36": 1,
+        "38": 3,
+        "39": 3,
+        "40": 2,
+        "41": 1
       },
-      "unidades": 80,
+      "unidades": 10,
       "cantidad_talles": 5,
       "precio": 60000
     },
@@ -106,14 +106,14 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "36": 10,
-        "37": 20,
-        "38": 30,
-        "39": 30,
-        "40": 20,
-        "41": 10
+        "36": 1,
+        "37": 2,
+        "38": 3,
+        "39": 3,
+        "40": 2,
+        "41": 1
       },
-      "unidades": 120,
+      "unidades": 12,
       "cantidad_talles": 6,
       "precio": 60000
     },
@@ -214,10 +214,10 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 2,
-        "37/38": 6,
+        "37/38": 5,
         "39/40": 8
       },
-      "unidades": 16,
+      "unidades": 15,
       "cantidad_talles": 3,
       "precio": 30263
     },
@@ -335,11 +335,10 @@
       "marca": "Ipanema",
       "talles": {
         "38": 2,
-        "39": 1,
-        "40.5": 1
+        "39": 1
       },
-      "unidades": 4,
-      "cantidad_talles": 3,
+      "unidades": 3,
+      "cantidad_talles": 2,
       "precio": 11499
     },
     {
@@ -353,10 +352,10 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "38": 3,
+        "38": 2,
         "39": 1
       },
-      "unidades": 5,
+      "unidades": 4,
       "cantidad_talles": 3,
       "precio": 18722
     },
@@ -390,9 +389,9 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "39": 3
+        "39": 2
       },
-      "unidades": 3,
+      "unidades": 2,
       "cantidad_talles": 1,
       "precio": 16307
     },
