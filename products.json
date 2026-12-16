@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T16:32:56.429263+00:00",
-  "total": 31,
+  "actualizado": "2026-12-16T23:40:25.919679+00:00",
+  "total": 30,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -12,11 +12,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 5,
+        "35/36": 17,
         "37/38": 16,
         "39/40": 8
       },
-      "unidades": 29,
+      "unidades": 41,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -30,11 +30,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 6,
-        "37/38": 14,
-        "39/40": 2
+        "35/36": 15,
+        "37/38": 22,
+        "39/40": 12
       },
-      "unidades": 22,
+      "unidades": 49,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -48,11 +48,12 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 1,
-        "39/40": 4
+        "35/36": 11,
+        "37/38": 10,
+        "39/40": 13
       },
-      "unidades": 5,
-      "cantidad_talles": 2,
+      "unidades": 34,
+      "cantidad_talles": 3,
       "precio": 20000
     },
     {
@@ -259,7 +260,7 @@
       "codigo": "HA0179-9256",
       "nombre": "Havaianas Slide Strap",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2347065611-ojotas-hombre-havaianas-slide-strap-crema-3536-_JM",
-      "imagen": "https://http2.mlstatic.com/D_621245-MLA118916884723_102026-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_741384-MLA117322780406_102026-O.webp",
       "color": "HA0179-9256",
       "modelo": "Havaianas Slide Strap",
       "genero": "",
@@ -272,22 +273,6 @@
       },
       "unidades": 20,
       "cantidad_talles": 4,
-      "precio": 40526
-    },
-    {
-      "codigo": "HA0179-4896",
-      "nombre": "Havaianas Slide Strap",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2347101837-ojotas-hombre-havaianas-slide-strap-verde-oliva-4142-_JM",
-      "imagen": "https://http2.mlstatic.com/D_741384-MLA117322780406_102026-O.webp",
-      "color": "HA0179-4896",
-      "modelo": "Havaianas Slide Strap",
-      "genero": "",
-      "marca": "Havaianas",
-      "talles": {
-        "41/42": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
       "precio": 40526
     },
     {
@@ -334,11 +319,13 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "38": 2,
-        "39": 1
+        "37": 2,
+        "38": 4,
+        "39": 3,
+        "40.5": 2
       },
-      "unidades": 3,
-      "cantidad_talles": 2,
+      "unidades": 11,
+      "cantidad_talles": 4,
       "precio": 11499
     },
     {
@@ -406,9 +393,9 @@
       "marca": "Ipanema",
       "talles": {
         "34.5": 2,
-        "37": 5
+        "37": 4
       },
-      "unidades": 7,
+      "unidades": 6,
       "cantidad_talles": 2,
       "precio": 16307
     },
