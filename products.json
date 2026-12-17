@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T12:10:53.426795+00:00",
-  "total": 30,
+  "actualizado": "2026-12-17T21:40:01.490975+00:00",
+  "total": 33,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -12,11 +12,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 17,
+        "35/36": 16,
         "37/38": 16,
         "39/40": 8
       },
-      "unidades": 41,
+      "unidades": 40,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -31,10 +31,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 15,
-        "37/38": 21,
+        "37/38": 20,
         "39/40": 12
       },
-      "unidades": 48,
+      "unidades": 47,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -42,7 +42,7 @@
       "codigo": "YC0143-1724",
       "nombre": "Chimmy Churry SANDALIA MAR",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2320968203-sandalias-mujer-chimmy-churry-mar-verde-militar-35-36-_JM",
-      "imagen": "https://http2.mlstatic.com/D_805401-MLA122051303610_122026-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_831340-MLA124057140281_122026-O.jpg",
       "color": "YC0143-1724",
       "modelo": "Chimmy Churry SANDALIA MAR",
       "genero": "",
@@ -50,11 +50,86 @@
       "talles": {
         "35/36": 11,
         "37/38": 10,
-        "39/40": 13
+        "39/40": 12
       },
-      "unidades": 34,
+      "unidades": 33,
       "cantidad_talles": 3,
       "precio": 20000
+    },
+    {
+      "codigo": "YC0144-991",
+      "nombre": "Chimmy Churry ZUECO TILCARA",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2403402757-zuecos-chimmy-churry-tilcara-unisex-chocolate-36-ar-_JM",
+      "imagen": "https://http2.mlstatic.com/D_900137-MLA124057139319_122026-O.webp",
+      "color": "YC0144-991",
+      "modelo": "Chimmy Churry ZUECO TILCARA",
+      "genero": "",
+      "marca": "Chimmy",
+      "talles": {
+        "36": 4,
+        "37": 16,
+        "38": 16,
+        "39": 2,
+        "40": 2,
+        "41": 4,
+        "42": 6,
+        "43": 6,
+        "44": 2,
+        "45": 2
+      },
+      "unidades": 60,
+      "cantidad_talles": 10,
+      "precio": 60000
+    },
+    {
+      "codigo": "YC0144-26",
+      "nombre": "Chimmy Churry ZUECO TILCARA",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2403390537-zuecos-chimmy-churry-tilcara-unisex-negro-36-ar-_JM",
+      "imagen": "https://http2.mlstatic.com/D_939228-MLA124055020791_122026-O.jpg",
+      "color": "YC0144-26",
+      "modelo": "Chimmy Churry ZUECO TILCARA",
+      "genero": "",
+      "marca": "Chimmy",
+      "talles": {
+        "36": 4,
+        "37": 16,
+        "38": 16,
+        "39": 2,
+        "40": 2,
+        "41": 4,
+        "42": 6,
+        "43": 6,
+        "44": 2,
+        "45": 2
+      },
+      "unidades": 60,
+      "cantidad_talles": 10,
+      "precio": 60000
+    },
+    {
+      "codigo": "YC0144-1592",
+      "nombre": "Chimmy Churry ZUECO TILCARA",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2403390535-zuecos-chimmy-churry-tilcara-unisex-vison-36-ar-_JM",
+      "imagen": "https://http2.mlstatic.com/D_805401-MLA122051303610_122026-O.webp",
+      "color": "YC0144-1592",
+      "modelo": "Chimmy Churry ZUECO TILCARA",
+      "genero": "",
+      "marca": "Chimmy",
+      "talles": {
+        "36": 4,
+        "37": 14,
+        "38": 15,
+        "39": 2,
+        "40": 2,
+        "41": 4,
+        "42": 6,
+        "43": 6,
+        "44": 2,
+        "45": 2
+      },
+      "unidades": 57,
+      "cantidad_talles": 10,
+      "precio": 60000
     },
     {
       "codigo": "YC0146-991",
@@ -66,14 +141,14 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "36": 1,
-        "37": 2,
+        "36": 9,
+        "37": 1,
         "38": 3,
         "39": 3,
         "40": 2,
         "41": 1
       },
-      "unidades": 12,
+      "unidades": 19,
       "cantidad_talles": 6,
       "precio": 60000
     },
@@ -109,12 +184,12 @@
       "talles": {
         "36": 1,
         "37": 2,
-        "38": 3,
+        "38": 2,
         "39": 3,
         "40": 2,
         "41": 1
       },
-      "unidades": 12,
+      "unidades": 11,
       "cantidad_talles": 6,
       "precio": 60000
     },
@@ -128,9 +203,9 @@
       "genero": "",
       "marca": "Crocs",
       "talles": {
-        "M13": 3
+        "M13": 2
       },
-      "unidades": 3,
+      "unidades": 2,
       "cantidad_talles": 1,
       "precio": 36790
     },
@@ -207,7 +282,7 @@
     {
       "codigo": "HA0178-555",
       "nombre": "Havaianas Slide Zero",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2350829487-ojotas-havaianas-originales-slide-zero-unisex-azul-marino-3536-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-2403128059-havaianas-ojotas-originales-slide-zero-unisex-azul-marino-azul-marino-3536-_JM",
       "imagen": "https://http2.mlstatic.com/D_803768-MLA121303069935_112026-O.webp",
       "color": "HA0178-555",
       "modelo": "Havaianas Slide Zero",
@@ -216,10 +291,11 @@
       "talles": {
         "35/36": 2,
         "37/38": 5,
-        "39/40": 8
+        "39/40": 8,
+        "41/42": 1
       },
-      "unidades": 15,
-      "cantidad_talles": 3,
+      "unidades": 16,
+      "cantidad_talles": 4,
       "precio": 30263
     },
     {
@@ -268,10 +344,10 @@
       "talles": {
         "35/36": 3,
         "37/38": 7,
-        "39/40": 8,
+        "39/40": 7,
         "41/42": 2
       },
-      "unidades": 20,
+      "unidades": 19,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -319,12 +395,11 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "38": 4,
-        "39": 3,
-        "40.5": 2
+        "38": 3,
+        "39": 3
       },
-      "unidades": 9,
-      "cantidad_talles": 3,
+      "unidades": 6,
+      "cantidad_talles": 2,
       "precio": 11499
     },
     {
