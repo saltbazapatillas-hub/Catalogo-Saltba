@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T11:50:30.286951+00:00",
-  "total": 32,
+  "actualizado": "2026-12-18T17:12:12.381559+00:00",
+  "total": 31,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -12,11 +12,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 16,
-        "37/38": 16,
-        "39/40": 8
+        "35/36": 15,
+        "37/38": 14,
+        "39/40": 1
       },
-      "unidades": 40,
+      "unidades": 30,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -48,18 +48,18 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 11,
+        "35/36": 9,
         "37/38": 9,
         "39/40": 11
       },
-      "unidades": 31,
+      "unidades": 29,
       "cantidad_talles": 3,
       "precio": 20000
     },
     {
       "codigo": "YC0144-991",
       "nombre": "Chimmy Churry ZUECO TILCARA",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2403402757-zuecos-chimmy-churry-tilcara-unisex-chocolate-36-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4346254598-zuecos-tilcara-chimmy-churry-unisex-chocolate-36-ar-_JM",
       "imagen": "https://http2.mlstatic.com/D_900137-MLA124057139319_122026-O.webp",
       "color": "YC0144-991",
       "modelo": "Chimmy Churry ZUECO TILCARA",
@@ -84,7 +84,7 @@
     {
       "codigo": "YC0144-26",
       "nombre": "Chimmy Churry ZUECO TILCARA",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2403390537-zuecos-chimmy-churry-tilcara-unisex-negro-36-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4346241124-zuecos-tilcara-chimmy-churry-unisex-negro-36-ar-_JM",
       "imagen": "https://http2.mlstatic.com/D_939228-MLA124055020791_122026-O.jpg",
       "color": "YC0144-26",
       "modelo": "Chimmy Churry ZUECO TILCARA",
@@ -109,7 +109,7 @@
     {
       "codigo": "YC0144-1592",
       "nombre": "Chimmy Churry ZUECO TILCARA",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-2403390535-zuecos-chimmy-churry-tilcara-unisex-vison-36-ar-_JM",
+      "link": "https://articulo.mercadolibre.com.ar/MLA-4346241400-zuecos-tilcara-chimmy-churry-unisex-vison-36-ar-_JM",
       "imagen": "https://http2.mlstatic.com/D_805401-MLA122051303610_122026-O.webp",
       "color": "YC0144-1592",
       "modelo": "Chimmy Churry ZUECO TILCARA",
@@ -144,11 +144,11 @@
         "36": 9,
         "37": 1,
         "38": 3,
-        "39": 3,
+        "39": 2,
         "40": 2,
         "41": 1
       },
-      "unidades": 19,
+      "unidades": 18,
       "cantidad_talles": 6,
       "precio": 60000
     },
@@ -324,12 +324,12 @@
       "genero": "",
       "marca": "Havaianas",
       "talles": {
-        "35/36": 3,
+        "35/36": 2,
         "37/38": 7,
         "39/40": 7,
         "41/42": 2
       },
-      "unidades": 19,
+      "unidades": 18,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -377,11 +377,12 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
+        "37": 1,
         "38": 3,
         "39": 3
       },
-      "unidades": 6,
-      "cantidad_talles": 2,
+      "unidades": 7,
+      "cantidad_talles": 3,
       "precio": 11499
     },
     {
@@ -395,9 +396,9 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "38": 2
+        "38": 1
       },
-      "unidades": 3,
+      "unidades": 2,
       "cantidad_talles": 2,
       "precio": 18722
     },
@@ -431,9 +432,9 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "39": 2
+        "39": 1
       },
-      "unidades": 2,
+      "unidades": 1,
       "cantidad_talles": 1,
       "precio": 16307
     },
@@ -441,33 +442,18 @@
       "codigo": "IP0052-669",
       "nombre": "Ipanema Shine Slide",
       "link": "https://articulo.mercadolibre.com.ar/MLA-4306696064-sandalias-ipanema-shine-slide-ojotas-mujer-marron-marron-345-ar-con-embalaje-adicional-_JM",
-      "imagen": "https://http2.mlstatic.com/D_699003-MLA117254213354_102026-O.jpg",
+      "imagen": "https://http2.mlstatic.com/D_667481-MLA118845597451_102026-O.jpg",
       "color": "IP0052-669",
       "modelo": "Ipanema Shine Slide",
       "genero": "",
       "marca": "Ipanema",
       "talles": {
         "34.5": 2,
-        "37": 2
-      },
-      "unidades": 4,
-      "cantidad_talles": 2,
-      "precio": 16307
-    },
-    {
-      "codigo": "IP0052-1636",
-      "nombre": "Ipanema Shine Slide",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4272357544-sandalias-ojotas-mujer-ipanema-shine-slide-verde-39-ar-_JM",
-      "imagen": "https://http2.mlstatic.com/D_667481-MLA118845597451_102026-O.jpg",
-      "color": "IP0052-1636",
-      "modelo": "Ipanema Shine Slide",
-      "genero": "",
-      "marca": "Ipanema",
-      "talles": {
+        "37": 2,
         "39": 1
       },
-      "unidades": 1,
-      "cantidad_talles": 1,
+      "unidades": 5,
+      "cantidad_talles": 3,
       "precio": 16307
     },
     {
