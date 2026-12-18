@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:28:35.381806+00:00",
+  "actualizado": "2026-12-18T11:50:30.286951+00:00",
   "total": 32,
   "productos": [
     {
@@ -49,10 +49,10 @@
       "marca": "Chimmy",
       "talles": {
         "35/36": 11,
-        "37/38": 10,
+        "37/38": 9,
         "39/40": 11
       },
-      "unidades": 32,
+      "unidades": 31,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -270,11 +270,11 @@
       "marca": "Havaianas",
       "talles": {
         "35/36": 2,
-        "37/38": 5,
+        "37/38": 4,
         "39/40": 3,
         "41/42": 2
       },
-      "unidades": 12,
+      "unidades": 11,
       "cantidad_talles": 4,
       "precio": 42842
     },
@@ -290,11 +290,10 @@
       "talles": {
         "35/36": 2,
         "37/38": 5,
-        "39/40": 8,
-        "41/42": 1
+        "39/40": 8
       },
-      "unidades": 16,
-      "cantidad_talles": 4,
+      "unidades": 15,
+      "cantidad_talles": 3,
       "precio": 30263
     },
     {
@@ -415,10 +414,10 @@
         "36": 1,
         "37": 6,
         "38": 9,
-        "39": 15,
+        "39": 14,
         "40.5": 6
       },
-      "unidades": 37,
+      "unidades": 36,
       "cantidad_talles": 5,
       "precio": 18722
     },
@@ -449,9 +448,9 @@
       "marca": "Ipanema",
       "talles": {
         "34.5": 2,
-        "37": 3
+        "37": 2
       },
-      "unidades": 5,
+      "unidades": 4,
       "cantidad_talles": 2,
       "precio": 16307
     },
