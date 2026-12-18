@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T21:40:01.490975+00:00",
-  "total": 33,
+  "actualizado": "2026-12-18T03:28:35.381806+00:00",
+  "total": 32,
   "productos": [
     {
       "codigo": "YC0143-7",
@@ -50,9 +50,9 @@
       "talles": {
         "35/36": 11,
         "37/38": 10,
-        "39/40": 12
+        "39/40": 11
       },
-      "unidades": 33,
+      "unidades": 32,
       "cantidad_talles": 3,
       "precio": 20000
     },
@@ -237,11 +237,10 @@
       "talles": {
         "35/36": 2,
         "37/38": 5,
-        "39/40": 4,
-        "41/42": 1
+        "39/40": 4
       },
-      "unidades": 12,
-      "cantidad_talles": 4,
+      "unidades": 11,
+      "cantidad_talles": 3,
       "precio": 42842
     },
     {
@@ -283,7 +282,7 @@
       "codigo": "HA0178-555",
       "nombre": "Havaianas Slide Zero",
       "link": "https://articulo.mercadolibre.com.ar/MLA-2403128059-havaianas-ojotas-originales-slide-zero-unisex-azul-marino-azul-marino-3536-_JM",
-      "imagen": "https://http2.mlstatic.com/D_803768-MLA121303069935_112026-O.webp",
+      "imagen": "https://http2.mlstatic.com/D_715262-MLA119580510442_112026-O.webp",
       "color": "HA0178-555",
       "modelo": "Havaianas Slide Zero",
       "genero": "",
@@ -296,22 +295,6 @@
       },
       "unidades": 16,
       "cantidad_talles": 4,
-      "precio": 30263
-    },
-    {
-      "codigo": "HA0178-90",
-      "nombre": "Havaianas Slide Zero",
-      "link": "https://articulo.mercadolibre.com.ar/MLA-4275608768-ojotas-havaianas-originales-slide-zero-unisex-negro-negro-4142-_JM",
-      "imagen": "https://http2.mlstatic.com/D_715262-MLA119580510442_112026-O.webp",
-      "color": "HA0178-90",
-      "modelo": "Havaianas Slide Zero",
-      "genero": "",
-      "marca": "Havaianas",
-      "talles": {
-        "41/42": 1
-      },
-      "unidades": 1,
-      "cantidad_talles": 1,
       "precio": 30263
     },
     {
@@ -413,11 +396,10 @@
       "marca": "Ipanema",
       "talles": {
         "36": 1,
-        "38": 2,
-        "39": 1
+        "38": 2
       },
-      "unidades": 4,
-      "cantidad_talles": 3,
+      "unidades": 3,
+      "cantidad_talles": 2,
       "precio": 18722
     },
     {
@@ -467,9 +449,9 @@
       "marca": "Ipanema",
       "talles": {
         "34.5": 2,
-        "37": 4
+        "37": 3
       },
-      "unidades": 6,
+      "unidades": 5,
       "cantidad_talles": 2,
       "precio": 16307
     },
