@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T11:18:15.954537+00:00",
+  "actualizado": "2026-12-19T16:20:52.636694+00:00",
   "total": 31,
   "productos": [
     {
@@ -12,11 +12,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 15,
+        "35/36": 14,
         "37/38": 14,
         "39/40": 1
       },
-      "unidades": 30,
+      "unidades": 29,
       "cantidad_talles": 3,
       "precio": 22000
     },
@@ -30,11 +30,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 15,
+        "35/36": 14,
         "37/38": 20,
         "39/40": 12
       },
-      "unidades": 47,
+      "unidades": 46,
       "cantidad_talles": 3,
       "precio": 22000
     },
@@ -48,11 +48,11 @@
       "genero": "",
       "marca": "Chimmy",
       "talles": {
-        "35/36": 9,
+        "35/36": 7,
         "37/38": 8,
         "39/40": 11
       },
-      "unidades": 28,
+      "unidades": 26,
       "cantidad_talles": 3,
       "precio": 22000
     },
@@ -142,13 +142,13 @@
       "marca": "Chimmy",
       "talles": {
         "36": 2,
-        "37": 3,
+        "37": 2,
         "38": 3,
         "39": 4,
         "40": 2,
         "41": 3
       },
-      "unidades": 17,
+      "unidades": 16,
       "cantidad_talles": 6,
       "precio": 66000
     },
@@ -328,9 +328,9 @@
         "35/36": 2,
         "37/38": 7,
         "39/40": 7,
-        "41/42": 2
+        "41/42": 1
       },
-      "unidades": 18,
+      "unidades": 17,
       "cantidad_talles": 4,
       "precio": 40526
     },
@@ -396,11 +396,10 @@
       "genero": "",
       "marca": "Ipanema",
       "talles": {
-        "36": 1,
-        "38": 1
+        "36": 1
       },
-      "unidades": 2,
-      "cantidad_talles": 2,
+      "unidades": 1,
+      "cantidad_talles": 1,
       "precio": 18722
     },
     {
@@ -481,13 +480,12 @@
       "genero": "",
       "marca": "One",
       "talles": {
-        "36": 1,
         "37": 5,
         "38": 4,
         "39": 4
       },
-      "unidades": 14,
-      "cantidad_talles": 4,
+      "unidades": 13,
+      "cantidad_talles": 3,
       "precio": 22550
     },
     {
@@ -549,11 +547,10 @@
       "genero": "",
       "marca": "One",
       "talles": {
-        "38": 1,
         "40": 1
       },
-      "unidades": 2,
-      "cantidad_talles": 2,
+      "unidades": 1,
+      "cantidad_talles": 1,
       "precio": 25190
     },
     {
