@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T21:28:31.523110+00:00",
+  "actualizado": "2026-12-19T03:23:39.199435+00:00",
   "total": 31,
   "productos": [
     {
@@ -18,7 +18,7 @@
       },
       "unidades": 30,
       "cantidad_talles": 3,
-      "precio": 20000
+      "precio": 22000
     },
     {
       "codigo": "YC0143-26",
@@ -36,7 +36,7 @@
       },
       "unidades": 47,
       "cantidad_talles": 3,
-      "precio": 20000
+      "precio": 22000
     },
     {
       "codigo": "YC0143-1724",
@@ -54,7 +54,7 @@
       },
       "unidades": 28,
       "cantidad_talles": 3,
-      "precio": 20000
+      "precio": 22000
     },
     {
       "codigo": "YC0144-991",
@@ -79,7 +79,7 @@
       },
       "unidades": 50,
       "cantidad_talles": 10,
-      "precio": 60000
+      "precio": 66000
     },
     {
       "codigo": "YC0144-26",
@@ -104,7 +104,7 @@
       },
       "unidades": 50,
       "cantidad_talles": 10,
-      "precio": 60000
+      "precio": 66000
     },
     {
       "codigo": "YC0144-1592",
@@ -129,7 +129,7 @@
       },
       "unidades": 46,
       "cantidad_talles": 10,
-      "precio": 60000
+      "precio": 66000
     },
     {
       "codigo": "YC0146-991",
@@ -150,7 +150,7 @@
       },
       "unidades": 17,
       "cantidad_talles": 6,
-      "precio": 60000
+      "precio": 66000
     },
     {
       "codigo": "YC0146-26",
@@ -170,7 +170,7 @@
       },
       "unidades": 12,
       "cantidad_talles": 5,
-      "precio": 60000
+      "precio": 66000
     },
     {
       "codigo": "YC0146-1685",
@@ -191,7 +191,7 @@
       },
       "unidades": 13,
       "cantidad_talles": 6,
-      "precio": 60000
+      "precio": 66000
     },
     {
       "codigo": "CC0020-2",
@@ -414,11 +414,11 @@
       "marca": "Ipanema",
       "talles": {
         "37": 6,
-        "38": 9,
+        "38": 8,
         "39": 14,
         "40.5": 6
       },
-      "unidades": 35,
+      "unidades": 34,
       "cantidad_talles": 4,
       "precio": 18722
     },
@@ -449,11 +449,10 @@
       "marca": "Ipanema",
       "talles": {
         "34.5": 2,
-        "37": 2,
-        "39": 1
+        "37": 2
       },
-      "unidades": 5,
-      "cantidad_talles": 3,
+      "unidades": 4,
+      "cantidad_talles": 2,
       "precio": 16307
     },
     {
