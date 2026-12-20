@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T16:36:12.586407+00:00",
+  "actualizado": "2026-12-20T20:57:35.549703+00:00",
   "total": 30,
   "productos": [
     {
@@ -378,9 +378,9 @@
       "marca": "Ipanema",
       "talles": {
         "38": 3,
-        "39": 3
+        "39": 1
       },
-      "unidades": 6,
+      "unidades": 4,
       "cantidad_talles": 2,
       "precio": 11499
     },
